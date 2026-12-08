@@ -2,8 +2,8 @@
 import json, os, random, signal, socket, sys, time
 from urllib.request import Request, urlopen
 
-VERSION = "v1"
-INSPECT = False        # 검사 로봇 없음
+VERSION = "v3"
+INSPECT = True        # 검사 로봇 없음
 
 LINE = os.environ.get("LINE_NAME", "line1")
 FACTORY = os.environ.get("FACTORY_URL", "http://localhost:8000")
