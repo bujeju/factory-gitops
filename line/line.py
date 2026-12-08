@@ -2,7 +2,7 @@
 import json, os, random, signal, socket, sys, time
 from urllib.request import Request, urlopen
 
-VERSION = "v3"
+VERSION = "v4
 INSPECT = True        # 검사 로봇 없음
 
 LINE = os.environ.get("LINE_NAME", "line1")
